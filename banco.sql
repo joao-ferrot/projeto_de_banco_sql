@@ -1,0 +1,11 @@
+ CREATE DATABASE CADASTRO_ALUNOS;
+ \c cadastro_alunos;
+ CREATE TABLE ALUNOS(
+
+    id SERIAL PRIMARY KEY,
+    nome VARCHAR(100),
+    email VARCHAR(100)UNIQUE NOT NULL,
+    idade INT
+ )
+
+    
